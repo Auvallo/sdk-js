@@ -1,6 +1,6 @@
 # Auvallo JavaScript SDK
 
-Read the confirmed audio state of a Site and control one Room at a time. This is a private development preview for Node.js 24 with no dependencies. Run the offline example and tests from the checkout.
+Read the confirmed audio state of a Site and control one Room at a time. This developer preview runs on Node.js 24 with no dependencies. Run the offline example and tests from the checkout.
 
 ```sh
 npm run example
