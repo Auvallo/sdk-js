@@ -1,0 +1,15 @@
+{
+  "name": "@auvallo/sdk-js",
+  "version": "0.1.0",
+  "description": "Site reads and conditional Room controls for Auvallo",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "exports": "./index.js",
+  "files": ["index.js"],
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test",
+    "example": "node example.js"
+  }
+}
